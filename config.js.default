@@ -1,0 +1,24 @@
+export default {
+  // Absolute path to the tools directory, forward slashes are recommended
+  workDir: 'C:/example/path/to/whatever',
+
+  // One of the presets below will be randomly used for translation
+  // If you want to use only one preset, just leave exactly one
+  translationPresets: [
+    ['en', 'he', 'ko', 'zh', 'en'],
+    ['en', 'zh', 'ko', 'vi', 'en'],
+    ['en', 'zh', 'en'],
+    ['en', 'vi', 'en', 'vi', 'en'],
+  ],
+
+  // Language codes that will be randomly used if no translationPresets are specified
+  // The preset will be generated as: [ 'en', ..., 'en' ]
+  languages: ['az', 'ar', 'bg', 'vi', 'el', 'he', 'id', 'sr', 'tt', 'fi', 'hi', 'cs', 'zh'],
+
+  // The length of random language preset if no presets are specified
+  translationChainLength: 3,
+
+  // How many translation lines the translation function will get,
+  // useful for speeding up translation if 3rd party API supports batch requests
+  maxBatchSize: 10,
+}

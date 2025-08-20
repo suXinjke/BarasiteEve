@@ -1,0 +1,7 @@
+{
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "windows-1252": "^3.0.4"
+  }
+}
